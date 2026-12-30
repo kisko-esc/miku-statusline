@@ -1,0 +1,6 @@
+# The fonts are in the release, and the installer writes these on each computer.
+*.ttf
+fuente-activa
+modelos.json
+# Claude Code writes the types here.
+miku/mod/.claude-plugin/types/

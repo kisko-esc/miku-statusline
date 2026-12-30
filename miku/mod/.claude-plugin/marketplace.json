@@ -1,0 +1,6 @@
+{
+  "name": "miku",
+  "description": "Miku for the status line",
+  "owner": { "name": "local" },
+  "plugins": [{ "name": "statusline", "source": "./", "description": "Hatsune Miku in the status line, acting out what Claude is doing. Needs her fonts: see the README." }]
+}

@@ -1,0 +1,1 @@
+{ "name": "statusline", "version": "1.0.0", "description": "Hatsune Miku in the status line, acting out what Claude is doing. Needs her fonts: see the README.", "author": { "name": "local" }, "types": "./types/index.d.ts" }

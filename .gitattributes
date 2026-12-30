@@ -1,0 +1,10 @@
+# Everything is stored as it is: the .cmd files need their Windows line endings.
+* -text
+*.webp binary
+miku/mod/hooks/imagenes*.ts linguist-generated
+miku/mod/hooks/escenas*.ts linguist-generated
+miku/mod/hooks/diva/imagenes*.ts linguist-generated
+miku/mod/hooks/diva/escenas*.ts linguist-generated
+miku/mod/hooks/diva/linea*.ts linguist-generated
+miku/mod/hooks/diva/vistas.ts linguist-generated
+miku/mod/hooks/diva/frames.ts linguist-generated
