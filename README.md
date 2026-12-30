@@ -255,7 +255,7 @@ Ask for them with `/miku dance` and the name or the number. In full screen she s
 
 **Her dances come from people.** They are motion capture or choreographies recorded by dancers, fitted to her body. Her hair, skirt and sleeves are simulated, so they move with her instead of going through her.
 
-**Full screen or not.** In full screen she moves at 30 pictures per second, notices the mouse and goes out. In the normal view she stays in the status line and moves at 10.
+**Full screen or not.** In full screen she moves at 30 pictures per second, notices the mouse and goes out. In the normal view she stays in the status line and moves at 10. In full screen, she takes about a tenth of one processor core in her spot and about a third while she is out.
 
 This repository has the mod and the installer. The fonts are only in the [release](../../releases/latest), because they take up 940 MB. The comments in the code are in Spanish.
 

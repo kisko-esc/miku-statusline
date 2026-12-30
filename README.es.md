@@ -255,7 +255,7 @@ Pídeselos con `/miku baila` y el nombre o el número. A pantalla completa sale 
 
 **Sus bailes son de personas.** Son capturas de movimiento o coreografías grabadas por bailarines, adaptadas a su cuerpo. El pelo, la falda y las mangas están simulados: se mueven con ella y no la atraviesan.
 
-**A pantalla completa o no.** A pantalla completa se mueve a 30 imágenes por segundo, nota el ratón y sale de su sitio. En la vista normal se queda en la línea de estado y se mueve a 10.
+**A pantalla completa o no.** A pantalla completa se mueve a 30 imágenes por segundo, nota el ratón y sale de su sitio. En la vista normal se queda en la línea de estado y se mueve a 10. A pantalla completa gasta más o menos una décima parte de un núcleo del procesador en su sitio, y un tercio cuando está fuera.
 
 En este repositorio están el mod y el instalador. Las fuentes solo están en la [descarga](../../releases/latest), porque ocupan 940 MB.
 
